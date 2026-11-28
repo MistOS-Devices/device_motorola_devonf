@@ -109,6 +109,11 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('liblog.so'),
     'vendor/lib64/mt6855/libmnl-mtk.so': blob_fixup()
         .add_needed('libcutils.so'),
+    'vendor/lib64/mt6855/libmtkcam_device3_hidl.so': blob_fixup()
+        .sig_replace(
+            '85 02 40 b9 a5 96 00 b9 68 02 40 b9 1f 09 00 71',
+            '85 02 40 b9 1f 20 03 d5 68 02 40 b9 1f 09 00 71',
+        ),
     (
         'vendor/lib/libcodec2_mtk_vdec.so',
         'vendor/lib64/libcodec2_mtk_vdec.so',
