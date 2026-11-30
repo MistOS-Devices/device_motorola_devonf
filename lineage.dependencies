@@ -34,12 +34,5 @@
     "target_path": "vendor/lineage-priv/keys",
     "remote": "github",
     "branch": "main"
-  },
-  {
-    "repository": "kjdev16/packages_modules_Bluetooth",
-    "target_path": "packages/modules/Bluetooth",
-    "remote": "github",
-    "branch": "17.0",
-      "override":true
   }
 ]
