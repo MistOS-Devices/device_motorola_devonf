@@ -44,6 +44,10 @@ lib_fixups: lib_fixups_user_type = {
 
 
 blob_fixups: blob_fixups_user_type = {
+    'vendor/firmware/wifi.cfg': blob_fixup()
+        .regex_replace(r'(?m)^SapCheckPmkidInDriver[ \t]+[^\r\n]*',
+                       'SapCheckPmkidInDriver 0')
+        .add_line_if_missing('SapCheckPmkidInDriver 0'),
     'system_ext/priv-app/ImsService/ImsService.apk': blob_fixup()
         .apktool_patch('patches/ImsService'),
     'system_ext/priv-app/MtkGbaService/MtkGbaService.apk': blob_fixup()
