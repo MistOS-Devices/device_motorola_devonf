@@ -19,7 +19,7 @@ PRODUCT_NAME := lineage_devonf
 PRODUCT_DEVICE := devonf
 PRODUCT_MANUFACTURER := motorola
 PRODUCT_BRAND := motorola
-PRODUCT_MODEL := moto g73 5G 
+PRODUCT_MODEL := moto g73 5G
 
 # MistOS Flags
 MISTOS_MAINTAINER := user@linux
@@ -35,7 +35,7 @@ PRODUCT_GMS_CLIENTID_BASE := android-motorola
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceName=devonf \
-    BuildDesc="devonf_g_sys-user 14 U1TNS34M.82-12-7-26 75f91 release-keys" \
-    BuildFingerprint=motorola/devonf_g_sys/devonf:14/U1TNS34M.82-12-7-26/75f91:user/release-keys
+    BuildDesc="devonf_g_sys-user 14 U1TNS34M.82-12-7-27 19ca30 release-keys" \
+    BuildFingerprint=motorola/devonf_g_sys/devonf:14/U1TNS34M.82-12-7-27/19ca30:user/release-keys
 
 -include vendor/lineage-priv/keys/keys.mk
